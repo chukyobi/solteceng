@@ -1,4 +1,4 @@
-export const AcademyUrl = `${process.env.NEXT_PUBLIC_ACADEMY_URL || 'https://academy.soltec.ng'}`;
+export const AcademyUrl = `${process.env.NEXT_PUBLIC_ACADEMY_URL || 'https://academy.solteceng.com'}`;
 export const BaseURL = `${process.env.NEXT_PUBLIC_BASE_URL || 'https://soltec-dev-env.eba-qpmbmsmx.af-south-1.elasticbeanstalk.com'}/api/v1`;
 
 export async function apiRequest(method, path, data) {
