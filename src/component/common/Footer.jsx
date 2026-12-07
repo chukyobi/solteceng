@@ -96,6 +96,12 @@ const Footer = () => {
             >
               Contact Us
             </Link>
+            <Link
+              href={'/privacy-policy'}
+              className='font-normal text-footerCol text-[16px] leading-[32px]'
+            >
+              Privacy Policy
+            </Link>
             {/* <span className='font-normal text-footerCol text-[16px] leading-[32px]'> */}
             {/* Terms & Conditions */}
             {/* </span> */}
